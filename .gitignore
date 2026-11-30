@@ -1,0 +1,10 @@
+target/
+nbproject/private/
+nbbuild/
+nbdist/
+*.class
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
